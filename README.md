@@ -39,9 +39,6 @@ El código recibe las condiciones establecidas y controla el funcionamiento del 
 
 El objetivo del proyecto es poner en práctica conocimientos de programación, electrónica y automatización, desarrollando un sistema capaz de controlar una banda transportadora mediante Arduino.
 
-📸 Proyecto
-
-Agrega aquí fotografías o videos del proyecto funcionando para mostrar el resultado.
 
 👨‍💻 Autor
 
